@@ -1,0 +1,811 @@
+{
+  "version": 1,
+  "source": "Roof center interpretations from owner panel 9 with GLO-30 and mapped road constraints; inferred dimensions and levels",
+  "photoPanel": 9,
+  "surveyedFootprintsTakePrecedence": true,
+  "rejectedPhotoPicks": [
+    [
+      2775,
+      1262
+    ],
+    [
+      2790,
+      1272
+    ],
+    [
+      2825,
+      1274
+    ],
+    [
+      2881,
+      1278
+    ],
+    [
+      2978,
+      1277
+    ],
+    [
+      3587,
+      1300
+    ],
+    [
+      3828,
+      1299
+    ],
+    [
+      3652,
+      1331
+    ],
+    [
+      3669,
+      1335
+    ]
+  ],
+  "roofs": [
+    {
+      "center": [
+        -3274.129,
+        1073.252
+      ],
+      "width": 15.57,
+      "depth": 11.62,
+      "levels": 2,
+      "rotation": 0.0679,
+      "ownerPanelPx": [
+        2855,
+        1279
+      ],
+      "distanceToMappedRoadM": 81.43
+    },
+    {
+      "center": [
+        -3270.314,
+        1012.37
+      ],
+      "width": 14.51,
+      "depth": 10.83,
+      "levels": 2,
+      "rotation": 0.0679,
+      "ownerPanelPx": [
+        2914,
+        1284
+      ],
+      "distanceToMappedRoadM": 20.95
+    },
+    {
+      "center": [
+        -3248.554,
+        971.704
+      ],
+      "width": 8.62,
+      "depth": 6.43,
+      "levels": 1,
+      "rotation": 0.7619,
+      "ownerPanelPx": [
+        2948,
+        1289
+      ],
+      "distanceToMappedRoadM": 3.9
+    },
+    {
+      "center": [
+        -3144.239,
+        882.44
+      ],
+      "width": 16.61,
+      "depth": 12.39,
+      "levels": 3,
+      "rotation": 0.9077,
+      "ownerPanelPx": [
+        3009,
+        1287
+      ],
+      "distanceToMappedRoadM": 14.85
+    },
+    {
+      "center": [
+        -3197.136,
+        882.178
+      ],
+      "width": 14.05,
+      "depth": 10.49,
+      "levels": 2,
+      "rotation": 0.9077,
+      "ownerPanelPx": [
+        3025,
+        1278
+      ],
+      "distanceToMappedRoadM": 27.0
+    },
+    {
+      "center": [
+        -3213.665,
+        871.548
+      ],
+      "width": 9.41,
+      "depth": 7.02,
+      "levels": 2,
+      "rotation": 0.9077,
+      "ownerPanelPx": [
+        3041,
+        1270
+      ],
+      "distanceToMappedRoadM": 46.57
+    },
+    {
+      "center": [
+        -3085.972,
+        818.895
+      ],
+      "width": 17.14,
+      "depth": 12.79,
+      "levels": 3,
+      "rotation": 0.9689,
+      "ownerPanelPx": [
+        3060,
+        1284
+      ],
+      "distanceToMappedRoadM": 24.43
+    },
+    {
+      "center": [
+        -3165.251,
+        817.576
+      ],
+      "width": 13.85,
+      "depth": 10.34,
+      "levels": 2,
+      "rotation": 1.0513,
+      "ownerPanelPx": [
+        3084,
+        1273
+      ],
+      "distanceToMappedRoadM": 39.3
+    },
+    {
+      "center": [
+        -3127.239,
+        799.121
+      ],
+      "width": 13.68,
+      "depth": 10.21,
+      "levels": 2,
+      "rotation": 0.9689,
+      "ownerPanelPx": [
+        3093,
+        1281
+      ],
+      "distanceToMappedRoadM": 20.78
+    },
+    {
+      "center": [
+        -3157.536,
+        793.25
+      ],
+      "width": 15.63,
+      "depth": 11.67,
+      "levels": 3,
+      "rotation": 0.847,
+      "ownerPanelPx": [
+        3108,
+        1265
+      ],
+      "distanceToMappedRoadM": 48.29
+    },
+    {
+      "center": [
+        -3067.418,
+        748.97
+      ],
+      "width": 17.84,
+      "depth": 13.31,
+      "levels": 2,
+      "rotation": 1.3598,
+      "ownerPanelPx": [
+        3131,
+        1289
+      ],
+      "distanceToMappedRoadM": 12.83
+    },
+    {
+      "center": [
+        -3114.252,
+        743.265
+      ],
+      "width": 12.66,
+      "depth": 9.45,
+      "levels": 2,
+      "rotation": 1.3598,
+      "ownerPanelPx": [
+        3150,
+        1276
+      ],
+      "distanceToMappedRoadM": 34.16
+    },
+    {
+      "center": [
+        -3094.765,
+        708.348
+      ],
+      "width": 11.66,
+      "depth": 8.7,
+      "levels": 2,
+      "rotation": 1.3598,
+      "ownerPanelPx": [
+        3183,
+        1281
+      ],
+      "distanceToMappedRoadM": 22.42
+    },
+    {
+      "center": [
+        -3058.878,
+        656.769
+      ],
+      "width": 14.14,
+      "depth": 10.55,
+      "levels": 2,
+      "rotation": 1.2504,
+      "ownerPanelPx": [
+        3231,
+        1292
+      ],
+      "distanceToMappedRoadM": 0.98
+    },
+    {
+      "center": [
+        -3043.9,
+        629.529
+      ],
+      "width": 14.05,
+      "depth": 10.48,
+      "levels": 2,
+      "rotation": 1.1414,
+      "ownerPanelPx": [
+        3258,
+        1293
+      ],
+      "distanceToMappedRoadM": 1.51
+    },
+    {
+      "center": [
+        -3048.88,
+        610.14
+      ],
+      "width": 8.78,
+      "depth": 6.55,
+      "levels": 1,
+      "rotation": 1.1574,
+      "ownerPanelPx": [
+        3281,
+        1293
+      ],
+      "distanceToMappedRoadM": 10.98
+    },
+    {
+      "center": [
+        -3048.295,
+        570.362
+      ],
+      "width": 16.64,
+      "depth": 12.42,
+      "levels": 2,
+      "rotation": 1.1574,
+      "ownerPanelPx": [
+        3326,
+        1287
+      ],
+      "distanceToMappedRoadM": 26.42
+    },
+    {
+      "center": [
+        -3029.249,
+        549.174
+      ],
+      "width": 13.91,
+      "depth": 10.38,
+      "levels": 2,
+      "rotation": 1.163,
+      "ownerPanelPx": [
+        3346,
+        1292
+      ],
+      "distanceToMappedRoadM": 17.41
+    },
+    {
+      "center": [
+        -3049.477,
+        537.208
+      ],
+      "width": 10.5,
+      "depth": 7.83,
+      "levels": 2,
+      "rotation": 1.163,
+      "ownerPanelPx": [
+        3364,
+        1282
+      ],
+      "distanceToMappedRoadM": 40.72
+    },
+    {
+      "center": [
+        -3019.938,
+        507.494
+      ],
+      "width": 9.52,
+      "depth": 7.1,
+      "levels": 2,
+      "rotation": 1.163,
+      "ownerPanelPx": [
+        3392,
+        1290
+      ],
+      "distanceToMappedRoadM": 25.39
+    },
+    {
+      "center": [
+        -3046.692,
+        485.001
+      ],
+      "width": 10.46,
+      "depth": 7.8,
+      "levels": 2,
+      "rotation": 1.3179,
+      "ownerPanelPx": [
+        3423,
+        1283
+      ],
+      "distanceToMappedRoadM": 58.53
+    },
+    {
+      "center": [
+        -3014.175,
+        470.156
+      ],
+      "width": 10.34,
+      "depth": 7.72,
+      "levels": 2,
+      "rotation": 1.4193,
+      "ownerPanelPx": [
+        3434,
+        1292
+      ],
+      "distanceToMappedRoadM": 30.52
+    },
+    {
+      "center": [
+        -3028.745,
+        451.664
+      ],
+      "width": 15.57,
+      "depth": 11.62,
+      "levels": 2,
+      "rotation": 1.5207,
+      "ownerPanelPx": [
+        3458,
+        1290
+      ],
+      "distanceToMappedRoadM": 47.55
+    },
+    {
+      "center": [
+        -3055.183,
+        434.749
+      ],
+      "width": 12.2,
+      "depth": 9.11,
+      "levels": 2,
+      "rotation": 1.5207,
+      "ownerPanelPx": [
+        3482,
+        1285
+      ],
+      "distanceToMappedRoadM": 74.8
+    },
+    {
+      "center": [
+        -3014.309,
+        405.652
+      ],
+      "width": 13.75,
+      "depth": 10.26,
+      "levels": 3,
+      "rotation": 1.5207,
+      "ownerPanelPx": [
+        3509,
+        1290
+      ],
+      "distanceToMappedRoadM": 35.43
+    },
+    {
+      "center": [
+        -3064.038,
+        396.744
+      ],
+      "width": 13.09,
+      "depth": 9.77,
+      "levels": 3,
+      "rotation": -1.5324,
+      "ownerPanelPx": [
+        3527,
+        1284
+      ],
+      "distanceToMappedRoadM": 85.09
+    },
+    {
+      "center": [
+        -2991.977,
+        372.779
+      ],
+      "width": 10.22,
+      "depth": 7.63,
+      "levels": 3,
+      "rotation": -1.4231,
+      "ownerPanelPx": [
+        3544,
+        1296
+      ],
+      "distanceToMappedRoadM": 11.24
+    },
+    {
+      "center": [
+        -3063.938,
+        362.719
+      ],
+      "width": 10.46,
+      "depth": 7.81,
+      "levels": 2,
+      "rotation": -1.3116,
+      "ownerPanelPx": [
+        3566,
+        1289
+      ],
+      "distanceToMappedRoadM": 79.85
+    },
+    {
+      "center": [
+        -3085.905,
+        329.537
+      ],
+      "width": 12.27,
+      "depth": 9.16,
+      "levels": 2,
+      "rotation": -1.3358,
+      "ownerPanelPx": [
+        3607,
+        1285
+      ],
+      "distanceToMappedRoadM": 93.24
+    },
+    {
+      "center": [
+        -3066.692,
+        311.813
+      ],
+      "width": 8.71,
+      "depth": 6.5,
+      "levels": 2,
+      "rotation": -1.3358,
+      "ownerPanelPx": [
+        3625,
+        1290
+      ],
+      "distanceToMappedRoadM": 70.55
+    },
+    {
+      "center": [
+        -3046.803,
+        289.966
+      ],
+      "width": 12.97,
+      "depth": 9.68,
+      "levels": 3,
+      "rotation": -1.4535,
+      "ownerPanelPx": [
+        3648,
+        1293
+      ],
+      "distanceToMappedRoadM": 48.12
+    },
+    {
+      "center": [
+        -3074.236,
+        276.159
+      ],
+      "width": 9.59,
+      "depth": 7.16,
+      "levels": 2,
+      "rotation": -1.4535,
+      "ownerPanelPx": [
+        3667,
+        1288
+      ],
+      "distanceToMappedRoadM": 73.81
+    },
+    {
+      "center": [
+        -3015.131,
+        248.655
+      ],
+      "width": 12.82,
+      "depth": 9.57,
+      "levels": 2,
+      "rotation": 1.5577,
+      "ownerPanelPx": [
+        3693,
+        1298
+      ],
+      "distanceToMappedRoadM": 14.77
+    },
+    {
+      "center": [
+        -3026.972,
+        220.718
+      ],
+      "width": 15.43,
+      "depth": 11.52,
+      "levels": 2,
+      "rotation": 1.2879,
+      "ownerPanelPx": [
+        3727,
+        1294
+      ],
+      "distanceToMappedRoadM": 33.53
+    },
+    {
+      "center": [
+        -3004.647,
+        200.479
+      ],
+      "width": 11.91,
+      "depth": 8.89,
+      "levels": 2,
+      "rotation": 1.2819,
+      "ownerPanelPx": [
+        3749,
+        1298
+      ],
+      "distanceToMappedRoadM": 17.86
+    },
+    {
+      "center": [
+        -2998.37,
+        179.025
+      ],
+      "width": 15.27,
+      "depth": 11.4,
+      "levels": 2,
+      "rotation": 1.1448,
+      "ownerPanelPx": [
+        3774,
+        1297
+      ],
+      "distanceToMappedRoadM": 20.27
+    },
+    {
+      "center": [
+        -3008.783,
+        160.313
+      ],
+      "width": 11.06,
+      "depth": 8.26,
+      "levels": 2,
+      "rotation": 1.1448,
+      "ownerPanelPx": [
+        3797,
+        1286
+      ],
+      "distanceToMappedRoadM": 37.48
+    },
+    {
+      "center": [
+        -2990.408,
+        150.898
+      ],
+      "width": 10.15,
+      "depth": 7.57,
+      "levels": 2,
+      "rotation": 1.1448,
+      "ownerPanelPx": [
+        3807,
+        1293
+      ],
+      "distanceToMappedRoadM": 24.64
+    },
+    {
+      "center": [
+        -2941.895,
+        470.432
+      ],
+      "width": 14.31,
+      "depth": 10.68,
+      "levels": 2,
+      "rotation": 1.4193,
+      "ownerPanelPx": [
+        3420,
+        1306
+      ],
+      "distanceToMappedRoadM": 40.98
+    },
+    {
+      "center": [
+        -2980.043,
+        462.964
+      ],
+      "width": 9.37,
+      "depth": 6.99,
+      "levels": 2,
+      "rotation": 1.4193,
+      "ownerPanelPx": [
+        3436,
+        1301
+      ],
+      "distanceToMappedRoadM": 2.14
+    },
+    {
+      "center": [
+        -2928.47,
+        438.915
+      ],
+      "width": 20.08,
+      "depth": 14.98,
+      "levels": 3,
+      "rotation": 1.5207,
+      "ownerPanelPx": [
+        3455,
+        1308
+      ],
+      "distanceToMappedRoadM": 51.96
+    },
+    {
+      "center": [
+        -2923.743,
+        424.797
+      ],
+      "width": 13.35,
+      "depth": 9.97,
+      "levels": 3,
+      "rotation": 1.5207,
+      "ownerPanelPx": [
+        3471,
+        1311
+      ],
+      "distanceToMappedRoadM": 55.98
+    },
+    {
+      "center": [
+        -2949.876,
+        410.915
+      ],
+      "width": 9.25,
+      "depth": 6.91,
+      "levels": 2,
+      "rotation": 1.5207,
+      "ownerPanelPx": [
+        3492,
+        1312
+      ],
+      "distanceToMappedRoadM": 29.18
+    },
+    {
+      "center": [
+        -2962.59,
+        322.713
+      ],
+      "width": 13.47,
+      "depth": 10.05,
+      "levels": 2,
+      "rotation": -1.3358,
+      "ownerPanelPx": [
+        3599,
+        1313
+      ],
+      "distanceToMappedRoadM": 28.27
+    },
+    {
+      "center": [
+        -2912.806,
+        293.27
+      ],
+      "width": 9.92,
+      "depth": 7.41,
+      "levels": 3,
+      "rotation": -1.3358,
+      "ownerPanelPx": [
+        3628,
+        1326
+      ],
+      "distanceToMappedRoadM": 83.54
+    },
+    {
+      "center": [
+        -2929.989,
+        239.714
+      ],
+      "width": 12.46,
+      "depth": 9.3,
+      "levels": 2,
+      "rotation": 1.2819,
+      "ownerPanelPx": [
+        3695,
+        1325
+      ],
+      "distanceToMappedRoadM": 64.88
+    },
+    {
+      "center": [
+        -2898.034,
+        224.822
+      ],
+      "width": 9.85,
+      "depth": 7.35,
+      "levels": 2,
+      "rotation": 1.1448,
+      "ownerPanelPx": [
+        3710,
+        1331
+      ],
+      "distanceToMappedRoadM": 90.03
+    },
+    {
+      "center": [
+        -2926.936,
+        203.273
+      ],
+      "width": 12.43,
+      "depth": 9.28,
+      "levels": 2,
+      "rotation": 1.1448,
+      "ownerPanelPx": [
+        3739,
+        1326
+      ],
+      "distanceToMappedRoadM": 54.8
+    },
+    {
+      "center": [
+        -2946.262,
+        188.122
+      ],
+      "width": 13.34,
+      "depth": 9.96,
+      "levels": 2,
+      "rotation": 1.1448,
+      "ownerPanelPx": [
+        3759,
+        1321
+      ],
+      "distanceToMappedRoadM": 30.94
+    },
+    {
+      "center": [
+        -2940.834,
+        171.25
+      ],
+      "width": 8.32,
+      "depth": 6.21,
+      "levels": 1,
+      "rotation": 1.1448,
+      "ownerPanelPx": [
+        3779,
+        1325
+      ],
+      "distanceToMappedRoadM": 28.91
+    },
+    {
+      "center": [
+        -2886.838,
+        84.007
+      ],
+      "width": 8.16,
+      "depth": 6.09,
+      "levels": 1,
+      "rotation": 1.2044,
+      "ownerPanelPx": [
+        3883,
+        1338
+      ],
+      "distanceToMappedRoadM": 45.77
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+Wunongding Forecourt & Architectural Real-Scan PBR Material Textures
+====================================================================
+
+All textures in this directory are derived exclusively from verified CC0-1.0
+real-world photography / surface photogrammetry texture captures (zero AI
+generation, zero procedural noise substitutes). Every source below is an
+off-site real-world physical material analogue matched to Wunongding reference
+photographs (none of the texture captures were photographed at Wunongding).
+No owner photos or on-site reference photographs are included in this directory.
+
+Sources & Channels:
+- deckWood <- wooden_planks
+  Source: https://polyhaven.com/a/wooden_planks
+  License: CC0-1.0 (https://polyhaven.com/license)
+  Acquisition: Photography
+  Physical Size: 2.0m x 2.0m | Off-site analogue: yes
+  Channels: {"albedo": "native Color", "normalXY": "native NormalGL (V-down)", "ao": "native AO", "roughness": "native Roughness"}
+  Deployed: deck-wood-albedo.webp (18684 B, sha256:df6874729f4851d929ac959bf7c1acd60263bb8f1ea14e92c0b21c9ea9d5c978)
+            deck-wood-detail.webp (83978 B, sha256:1d85356445664117e57f5ed0094b466650ee9c0f71fc8570e50691b1d1b7c8a8)
+  Original Color SHA-256: 02a124390e368fe7ae4bb98235fd02113cd4159fd5a7ea580ccba3e319b3577b
+- paintedRailing <- Planks028
+  Source: https://ambientcg.com/view?id=Planks028
+  License: CC0-1.0 (https://docs.ambientcg.com/license/)
+  Acquisition: Surface Photogrammetry
+  Physical Size: 0.8m x 0.8m | Off-site analogue: yes
+  Channels: {"albedo": "native Color (rot90)", "normalXY": "native NormalGL (rot90, V-down)", "ao": "native AO (rot90)", "roughness": "native Roughness (rot90)"}
+  Deployed: painted-railing-albedo.webp (30152 B, sha256:f7b70f569d12a40e533524e5291974268eef52397ac2d946c0f623546f113bed)
+            painted-railing-detail.webp (146884 B, sha256:88d315f1985784accfb77ab1c8af934b22b439e39ea473f50c91f2d004a3f38a)
+  Original Color SHA-256: 3355c20a53a04a5432b71990283b82077e5986ff543ebfd644a3ae3c471d976b
+- limePlaster <- PaintedPlaster017
+  Source: https://ambientcg.com/view?id=PaintedPlaster017
+  License: CC0-1.0 (https://docs.ambientcg.com/license/)
+  Acquisition: Surface Photogrammetry
+  Physical Size: unreported by publisher | Off-site analogue: yes
+  Channels: {"albedo": "native Color", "normalXY": "native NormalGL (V-down)", "ao": "derived from native Displacement (publisher AO absent)", "roughness": "native Roughness"}
+  Deployed: lime-plaster-albedo.webp (4948 B, sha256:20bbf3668cca535401dd6ac10ba8f4e98465b1c029bbececc3f667b4a1ee8fc6)
+            lime-plaster-detail.webp (172404 B, sha256:534a563c9717378d0915f41ef48320a6e536918f1d349d0f02c706c9ad03dd23)
+  Original Color SHA-256: d1c12804d3643714780f7bbd1cf76c7cb94b4d01169826efcefb1a7d4d389380
+- pavingStone <- PavingStones029
+  Source: https://ambientcg.com/view?id=PavingStones029
+  License: CC0-1.0 (https://docs.ambientcg.com/license/)
+  Acquisition: Surface Photogrammetry
+  Physical Size: unreported by publisher | Off-site analogue: yes
+  Channels: {"albedo": "native Color", "normalXY": "native NormalGL (V-down)", "ao": "native AO", "roughness": "native Roughness"}
+  Deployed: paving-stone-albedo.webp (16674 B, sha256:0481688634eec8a2d83b09f027f1485325bce62f12c25f806f0123a673f420aa)
+            paving-stone-detail.webp (205868 B, sha256:687518ee9965e7e2a07fdcf65fda11ded97371a834f9173684662b2a866d3e0c)
+  Original Color SHA-256: 86de38fc23391f12ddcf86e489901be1b3dd2f2eedd79674eb2fc87c403cbf12
+- stoneMasonry <- japanese_stone_wall
+  Source: https://polyhaven.com/a/japanese_stone_wall
+  License: CC0-1.0 (https://polyhaven.com/license)
+  Acquisition: Photography
+  Physical Size: 1.9m x 1.9m | Off-site analogue: yes
+  Channels: {"albedo": "native Color", "normalXY": "native NormalGL (V-down)", "ao": "native AO", "roughness": "native Roughness"}
+  Deployed: stone-masonry-albedo.webp (79530 B, sha256:8e36627a4e32e7c2099a670e7c9f299ff63fd4ecd9c3251ccd25f39db7a99e19)
+            stone-masonry-detail.webp (243882 B, sha256:d0a3e6d229cd1bb9b47073783e6c3c520b493f295baf95f7e71967d195713cd2)
+  Original Color SHA-256: a411d298f552c62f9cce4aab216f1cff06391955c5e0e187c6cfae446523a583
+- clayRoof <- roof_tiles
+  Source: https://polyhaven.com/a/roof_tiles
+  License: CC0-1.0 (https://polyhaven.com/license)
+  Acquisition: Donated texture accepted by Poly Haven. Submission rules require photo scanning or photometric stereo. The per-asset credit is All and does not distinguish the technique.
+  Physical Size: 2.0m x 2.0m | Off-site analogue: yes
+  Channels: {"albedo": "native Color", "normalXY": "native NormalGL (V-down)", "ao": "native AO", "roughness": "native Roughness"}
+  Deployed: clay-roof-albedo.webp (89554 B, sha256:3bd698553685025e33cf1071bf2419bb449c7f4d88cd4b336bba7da4445bdbe6)
+            clay-roof-detail.webp (246722 B, sha256:6d2d03cb8784a989ba83f645e3457ca2ad259a8a4babaeff2ce8c8dd0e2410a5)
+  Original Color SHA-256: 3b09b333e68460beb2a127216f393da4806063e4d330617817f9deb762909f13
+- giltMetal <- Gold_slightly_chipped_marked_seamless_metal_surface_texture
+  Source: https://commons.wikimedia.org/wiki/File:Gold_slightly_chipped_marked_seamless_metal_surface_texture.jpg
+  License: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Acquisition: Photographed metal surface, SONY DSC-RX100. Gold in appearance, composition and gilding process unknown. Seamless color only, not a scanned material set.
+  Physical Size: unreported by publisher | Off-site analogue: yes
+  Channels: {"albedo": "native Color (real photo)", "normalXY": "neutral flat 0.5 (not scanned)", "ao": "neutral 1.0 (not scanned)", "roughness": "constant 0.36 shader parameter (not scanned)"}
+  Deployed: gilt-metal-albedo.webp (2238 B, sha256:f4815dd228976d8111b1dbed7f9f6195ce5cdf356fdf3f1977002fb32c36334a)
+            gilt-metal-detail.webp (602 B, sha256:a7e7eda5ab9662361e5ab0da04221d3f8a5c60c1d470fcd236edfcd6266f252b)
+  Original Color SHA-256: b43a37d878730622154a5f996a79db65a02c2db37b67c9f59c564cde015e5e06
+- forecourtGravel <- gravel_floor_02
+  Source: https://polyhaven.com/a/gravel_floor_02
+  License: CC0-1.0 (https://polyhaven.com/license)
+  Acquisition: Photography
+  Physical Size: 2.0m x 2.0m | Off-site analogue: yes
+  Channels: {"albedo": "native Color", "normalXY": "native NormalGL (V-down)", "ao": "native AO", "roughness": "native Roughness"}
+  Deployed: forecourt-gravel-albedo.webp (120046 B, sha256:0a5533d68985d456ff6c2d0f921726400d75faafd8f2d113079b791caa61fb62)
+            forecourt-gravel-detail.webp (318892 B, sha256:75ef016520ba710d05886937b3cbe0aecf8790759466676513f775c9c6ddfe05)
+  Original Color SHA-256: 27c8953655dd2f289106106bb2c2c4845f77152bf1621b3d7091bd43b5083ffc
+- forecourtAsphalt <- asphalt_04
+  Source: https://polyhaven.com/a/asphalt_04
+  License: CC0-1.0 (https://polyhaven.com/license)
+  Acquisition: Photography
+  Physical Size: 4.04m x 4.04m | Off-site analogue: yes
+  Channels: {"albedo": "native Color", "normalXY": "native NormalGL (V-down)", "ao": "native AO", "roughness": "native Roughness"}
+  Deployed: forecourt-asphalt-albedo.webp (63568 B, sha256:3640c39d555f4a74a15a11971662b47195221d421719e7f91bc916c750e9e104)
+            forecourt-asphalt-detail.webp (157034 B, sha256:0bf706385aab6bee8cff8fe2daa72dcc659ec668d0436d5e21a1f617992e7060)
+  Original Color SHA-256: e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976
+
+Total deployed WebP texture payload: 2001660 bytes (1954.7 KiB)

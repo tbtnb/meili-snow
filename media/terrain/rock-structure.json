@@ -1,0 +1,145 @@
+{
+  "version": 2,
+  "width": 800,
+  "height": 368,
+  "reference": [
+    6000,
+    1506
+  ],
+  "camera": [
+    0.0,
+    7.0,
+    0.0
+  ],
+  "axes": [
+    [
+      -0.2735296533227372,
+      0.036133304758366125,
+      -0.9611846404517617
+    ],
+    [
+      0.12402174394615091,
+      0.9922774675148557,
+      0.002008604206986349
+    ],
+    [
+      -0.9538344383496009,
+      0.11865838255068194,
+      0.2758986271599724
+    ]
+  ],
+  "focal": 3535.8431476554724,
+  "rangeMaxM": 32000,
+  "windows": [
+    [
+      1710,
+      742,
+      2500,
+      1130
+    ],
+    [
+      3210,
+      655,
+      4075,
+      1095
+    ],
+    [
+      3655,
+      842,
+      4220,
+      1208
+    ],
+    [
+      2690,
+      1140,
+      4510,
+      1458
+    ],
+    [
+      1010,
+      655,
+      1850,
+      1100
+    ],
+    [
+      2360,
+      675,
+      3370,
+      1115
+    ],
+    [
+      3950,
+      696,
+      4910,
+      1176
+    ],
+    [
+      660,
+      746,
+      1150,
+      1162
+    ]
+  ],
+  "format": "gzip-row-delta-planar-rgba8-u16",
+  "sourceImageSha256": "5b0b81cbd4b2677e4482a3d51d2a79f981f4fd7f9660fa9a782423ae06777639",
+  "regions": [
+    {
+      "name": "crown",
+      "supportedTexels": 124308,
+      "coverage": 0.4222,
+      "structureCorrelationLimit": "no direct camera luminance",
+      "depthStepM": 15.625
+    },
+    {
+      "name": "summit",
+      "supportedTexels": 198634,
+      "coverage": 0.6747,
+      "structureCorrelationLimit": "no direct camera luminance",
+      "depthStepM": 15.625
+    },
+    {
+      "name": "ice",
+      "supportedTexels": 56108,
+      "coverage": 0.1906,
+      "structureCorrelationLimit": "no direct camera luminance",
+      "depthStepM": 15.625
+    },
+    {
+      "name": "landcover",
+      "source": "existing field and forest boundaries"
+    },
+    {
+      "name": "goddess",
+      "supportedTexels": 141297,
+      "coverage": 0.4799,
+      "structureCorrelationLimit": "no direct camera luminance",
+      "depthStepM": 15.625
+    },
+    {
+      "name": "middle",
+      "supportedTexels": 167252,
+      "coverage": 0.5681,
+      "structureCorrelationLimit": "no direct camera luminance",
+      "depthStepM": 15.625
+    },
+    {
+      "name": "north",
+      "supportedTexels": 161242,
+      "coverage": 0.5477,
+      "structureCorrelationLimit": "no direct camera luminance",
+      "depthStepM": 15.625
+    },
+    {
+      "name": "south",
+      "supportedTexels": 2887,
+      "coverage": 0.0098,
+      "structureCorrelationLimit": "no direct camera luminance",
+      "depthStepM": 15.625
+    }
+  ],
+  "provenance": "Wunongding views 2/8/9/10. Quantized exposure-independent classes, structural relief, discontinuities and first-hit depth. Single-view depths are not surveyed.",
+  "decodedBytes": 14131200,
+  "decodedTexelsSha256": "1e647581b744b8ebdd5fb0914b1b815f229a6cea9a8ce1f8f44df89ea1cdad11",
+  "bytes": 1656302,
+  "sha256": "fd494f1c8a6dc806771fd9225fb47344ae95caa5f5c60fbf0229ee6e4cdeae43"
+}

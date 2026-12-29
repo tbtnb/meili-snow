@@ -1,0 +1,1260 @@
+{
+  "version": 1,
+  "license": "ATTRIBUTION.txt",
+  "materialOrigin": "Verified CC0-1.0 real-world photography / photogrammetry PBR scans (off-site analogues, zero AI generation)",
+  "tileSize": 512,
+  "layers": [
+    "deckWood",
+    "paintedRailing",
+    "limePlaster",
+    "pavingStone",
+    "stoneMasonry",
+    "clayRoof",
+    "giltMetal",
+    "forecourtGravel",
+    "forecourtAsphalt"
+  ],
+  "files": {
+    "deckWoodAlbedo": {
+      "path": "deck-wood-albedo.webp",
+      "bytes": 18684,
+      "sha256": "df6874729f4851d929ac959bf7c1acd60263bb8f1ea14e92c0b21c9ea9d5c978",
+      "usage": "Viewing deck planks, stair risers, boardwalk, and wooden balcony (Surface.Wood, Surface.Riser) - sRGB real-photo albedo",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "srgb",
+      "linearMeanRgb": [
+        0.21607,
+        0.13417,
+        0.08124
+      ],
+      "source": "wooden_planks (https://polyhaven.com/a/wooden_planks) | CC0-1.0 | Photography",
+      "sourceUrl": "https://polyhaven.com/a/wooden_planks",
+      "sourceAssetId": "wooden_planks",
+      "authors": {
+        "Dario Barresi": "Processing",
+        "Charlotte Baglioni": "Photography"
+      },
+      "acquisitionMethod": "Photography",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        2.0,
+        2.0
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "wooden_planks_diff_2k.jpg",
+          "bytes": 1940468,
+          "sha256": "02a124390e368fe7ae4bb98235fd02113cd4159fd5a7ea580ccba3e319b3577b",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "wooden_planks_nor_gl_2k.jpg",
+          "bytes": 3135183,
+          "sha256": "a7ff9954729e7d4dd678b1e35a2edacef9246e45d25a714c000ce95e3cc4e436",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "wooden_planks_rough_2k.jpg",
+          "bytes": 1010429,
+          "sha256": "6b9761d9955a6405e73d0040348cf856bfa3d94127baab3b177cdd8d27390f95",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "wooden_planks_ao_2k.jpg",
+          "bytes": 2225631,
+          "sha256": "e1b2e7cb192bb91142f7c252b141a290551c46ffe30fbf9d4e1cd1fba9ef0da2",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "wooden_planks_disp_2k.jpg",
+          "bytes": 655118,
+          "sha256": "8a909e0ba94e758cc655a27c1d0598482ada29f21c855343ba1e0b857622e61a",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Extracted 8 clean full-width plank interiors (excluding inter-plank gap joists) to avoid double seams on 0.177m deck board geometry; 512x512 Lanczos.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "deckWoodDetail": {
+      "path": "deck-wood-detail.webp",
+      "bytes": 83978,
+      "sha256": "1d85356445664117e57f5ed0094b466650ee9c0f71fc8570e50691b1d1b7c8a8",
+      "usage": "Viewing deck planks, stair risers, boardwalk, and wooden balcony (Surface.Wood, Surface.Riser) - linear RG normalXY (V-down), B AO, A Roughness",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "linear",
+      "source": "wooden_planks (https://polyhaven.com/a/wooden_planks) | CC0-1.0 | Photography",
+      "sourceUrl": "https://polyhaven.com/a/wooden_planks",
+      "sourceAssetId": "wooden_planks",
+      "authors": {
+        "Dario Barresi": "Processing",
+        "Charlotte Baglioni": "Photography"
+      },
+      "acquisitionMethod": "Photography",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        2.0,
+        2.0
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "wooden_planks_diff_2k.jpg",
+          "bytes": 1940468,
+          "sha256": "02a124390e368fe7ae4bb98235fd02113cd4159fd5a7ea580ccba3e319b3577b",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "wooden_planks_nor_gl_2k.jpg",
+          "bytes": 3135183,
+          "sha256": "a7ff9954729e7d4dd678b1e35a2edacef9246e45d25a714c000ce95e3cc4e436",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "wooden_planks_rough_2k.jpg",
+          "bytes": 1010429,
+          "sha256": "6b9761d9955a6405e73d0040348cf856bfa3d94127baab3b177cdd8d27390f95",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "wooden_planks_ao_2k.jpg",
+          "bytes": 2225631,
+          "sha256": "e1b2e7cb192bb91142f7c252b141a290551c46ffe30fbf9d4e1cd1fba9ef0da2",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "wooden_planks_disp_2k.jpg",
+          "bytes": 655118,
+          "sha256": "8a909e0ba94e758cc655a27c1d0598482ada29f21c855343ba1e0b857622e61a",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Extracted 8 clean full-width plank interiors (excluding inter-plank gap joists) to avoid double seams on 0.177m deck board geometry; 512x512 Lanczos.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "paintedRailingAlbedo": {
+      "path": "painted-railing-albedo.webp",
+      "bytes": 30152,
+      "sha256": "f7b70f569d12a40e533524e5291974268eef52397ac2d946c0f623546f113bed",
+      "usage": "Crimson painted railings, handrails, posts, pavilion pillars, gateway lacquer, and building trim (Surface.Matte, Surface.Painted) - sRGB real-photo albedo",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "srgb",
+      "linearMeanRgb": [
+        0.52056,
+        0.14091,
+        0.09972
+      ],
+      "source": "Planks028 (https://ambientcg.com/view?id=Planks028) | CC0-1.0 | Surface Photogrammetry",
+      "sourceUrl": "https://ambientcg.com/view?id=Planks028",
+      "sourceAssetId": "Planks028",
+      "authors": {
+        "ambientCG / Lennart Demes": "Publisher and site owner. The page does not separately name a camera operator."
+      },
+      "acquisitionMethod": "Surface Photogrammetry",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "physicalSizeM": [
+        0.8,
+        0.8
+      ],
+      "archiveSha256": "c54b4d457c27dc89a214502e8a17fbe195465c0af3534faf6c135631e2c93c99",
+      "rawMaps": {
+        "AO": {
+          "filename": "Planks028_2K-JPG_AmbientOcclusion.jpg",
+          "bytes": 1881447,
+          "sha256": "2fda722f05d4361382c37a0f14cf1313e1d28d8879b9ca254babfffcbd777712",
+          "width": 2048,
+          "height": 2048
+        },
+        "Color": {
+          "filename": "Planks028_2K-JPG_Color.jpg",
+          "bytes": 4726075,
+          "sha256": "3355c20a53a04a5432b71990283b82077e5986ff543ebfd644a3ae3c471d976b",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "Planks028_2K-JPG_Displacement.jpg",
+          "bytes": 599859,
+          "sha256": "d6a25642445ada524b7e23660455486bbdd54191a4bdd38a213a976ce1d23fa7",
+          "width": 2048,
+          "height": 2048
+        },
+        "Metalness": {
+          "filename": "Planks028_2K-JPG_Metalness.jpg",
+          "bytes": 24139,
+          "sha256": "87104866a838e2f874a658911165b05c483be0faacad847268fdc21dc9cae58e",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "Planks028_2K-JPG_NormalGL.jpg",
+          "bytes": 6167419,
+          "sha256": "98ac01ba2ecaf309782ea7c0d701bd3635f6fde07622cc051288ef8fe51f46e4",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "Planks028_2K-JPG_Roughness.jpg",
+          "bytes": 1569054,
+          "sha256": "d32d1652b4e2049abf014467183aa3033559d82e4daa75f31f41dd153ed07639",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Extracted 4 clean painted board interiors (excluding board gaps so no seam splits railing posts/bars), rotated 90deg CCW with exact NormalGL tangent rotation; 512x512 Lanczos.",
+      "channels": {
+        "albedo": "native Color (rot90)",
+        "normalXY": "native NormalGL (rot90, V-down)",
+        "ao": "native AO (rot90)",
+        "roughness": "native Roughness (rot90)"
+      }
+    },
+    "paintedRailingDetail": {
+      "path": "painted-railing-detail.webp",
+      "bytes": 146884,
+      "sha256": "88d315f1985784accfb77ab1c8af934b22b439e39ea473f50c91f2d004a3f38a",
+      "usage": "Crimson painted railings, handrails, posts, pavilion pillars, gateway lacquer, and building trim (Surface.Matte, Surface.Painted) - linear RG normalXY (V-down), B AO, A Roughness",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "linear",
+      "source": "Planks028 (https://ambientcg.com/view?id=Planks028) | CC0-1.0 | Surface Photogrammetry",
+      "sourceUrl": "https://ambientcg.com/view?id=Planks028",
+      "sourceAssetId": "Planks028",
+      "authors": {
+        "ambientCG / Lennart Demes": "Publisher and site owner. The page does not separately name a camera operator."
+      },
+      "acquisitionMethod": "Surface Photogrammetry",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "physicalSizeM": [
+        0.8,
+        0.8
+      ],
+      "archiveSha256": "c54b4d457c27dc89a214502e8a17fbe195465c0af3534faf6c135631e2c93c99",
+      "rawMaps": {
+        "AO": {
+          "filename": "Planks028_2K-JPG_AmbientOcclusion.jpg",
+          "bytes": 1881447,
+          "sha256": "2fda722f05d4361382c37a0f14cf1313e1d28d8879b9ca254babfffcbd777712",
+          "width": 2048,
+          "height": 2048
+        },
+        "Color": {
+          "filename": "Planks028_2K-JPG_Color.jpg",
+          "bytes": 4726075,
+          "sha256": "3355c20a53a04a5432b71990283b82077e5986ff543ebfd644a3ae3c471d976b",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "Planks028_2K-JPG_Displacement.jpg",
+          "bytes": 599859,
+          "sha256": "d6a25642445ada524b7e23660455486bbdd54191a4bdd38a213a976ce1d23fa7",
+          "width": 2048,
+          "height": 2048
+        },
+        "Metalness": {
+          "filename": "Planks028_2K-JPG_Metalness.jpg",
+          "bytes": 24139,
+          "sha256": "87104866a838e2f874a658911165b05c483be0faacad847268fdc21dc9cae58e",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "Planks028_2K-JPG_NormalGL.jpg",
+          "bytes": 6167419,
+          "sha256": "98ac01ba2ecaf309782ea7c0d701bd3635f6fde07622cc051288ef8fe51f46e4",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "Planks028_2K-JPG_Roughness.jpg",
+          "bytes": 1569054,
+          "sha256": "d32d1652b4e2049abf014467183aa3033559d82e4daa75f31f41dd153ed07639",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Extracted 4 clean painted board interiors (excluding board gaps so no seam splits railing posts/bars), rotated 90deg CCW with exact NormalGL tangent rotation; 512x512 Lanczos.",
+      "channels": {
+        "albedo": "native Color (rot90)",
+        "normalXY": "native NormalGL (rot90, V-down)",
+        "ao": "native AO (rot90)",
+        "roughness": "native Roughness (rot90)"
+      }
+    },
+    "limePlasterAlbedo": {
+      "path": "lime-plaster-albedo.webp",
+      "bytes": 4948,
+      "sha256": "20bbf3668cca535401dd6ac10ba8f4e98465b1c029bbececc3f667b4a1ee8fc6",
+      "usage": "White stupa lime stucco plaster, waist base, whitewashed plinths, and Tibetan building exterior walls (Surface.Plaster, Surface.Waist, white Surface.Plinth) - sRGB real-photo albedo",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "srgb",
+      "linearMeanRgb": [
+        0.51449,
+        0.52049,
+        0.49897
+      ],
+      "source": "PaintedPlaster017 (https://ambientcg.com/view?id=PaintedPlaster017) | CC0-1.0 | Surface Photogrammetry",
+      "sourceUrl": "https://ambientcg.com/view?id=PaintedPlaster017",
+      "sourceAssetId": "PaintedPlaster017",
+      "authors": {
+        "ambientCG / Lennart Demes": "Publisher and site owner. The page does not separately name a camera operator."
+      },
+      "acquisitionMethod": "Surface Photogrammetry",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "physicalSizeM": null,
+      "archiveSha256": "37273fc6baf6c3ea81626fa1b0d3b5444cfed7e1dbd8dafe6aeaaed037c3d650",
+      "rawMaps": {
+        "Color": {
+          "filename": "PaintedPlaster017_2K-PNG_Color.png",
+          "bytes": 2675232,
+          "sha256": "d1c12804d3643714780f7bbd1cf76c7cb94b4d01169826efcefb1a7d4d389380",
+          "width": 2048,
+          "height": 1024
+        },
+        "Displacement": {
+          "filename": "PaintedPlaster017_2K-PNG_Displacement.png",
+          "bytes": 3781292,
+          "sha256": "f233287e74d86bfc1c6b1dcfee850d932ccb0652727c4ebbf0ac6a3960976a9a",
+          "width": 2048,
+          "height": 1024
+        },
+        "NormalGL": {
+          "filename": "PaintedPlaster017_2K-PNG_NormalGL.png",
+          "bytes": 11863789,
+          "sha256": "f67bea6cf27359a163067d2c2db34102d65ebe452372572da8ac329dbc708dbb",
+          "width": 2048,
+          "height": 1024
+        },
+        "Roughness": {
+          "filename": "PaintedPlaster017_2K-PNG_Roughness.png",
+          "bytes": 956578,
+          "sha256": "8710837b928d7e0fe562971f8166f6a397fe8b915db09ec6fd121d2dd042a2c5",
+          "width": 2048,
+          "height": 1024
+        }
+      },
+      "processing": "Stacked two half-shifted copies of native 2048x1024 seamless plaster to preserve exact 2:1 aspect in 512x512 square layer; subtle AO derived from native Displacement (no publisher AO).",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "derived from native Displacement (publisher AO absent)",
+        "roughness": "native Roughness"
+      }
+    },
+    "limePlasterDetail": {
+      "path": "lime-plaster-detail.webp",
+      "bytes": 172404,
+      "sha256": "534a563c9717378d0915f41ef48320a6e536918f1d349d0f02c706c9ad03dd23",
+      "usage": "White stupa lime stucco plaster, waist base, whitewashed plinths, and Tibetan building exterior walls (Surface.Plaster, Surface.Waist, white Surface.Plinth) - linear RG normalXY (V-down), B AO, A Roughness",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "linear",
+      "source": "PaintedPlaster017 (https://ambientcg.com/view?id=PaintedPlaster017) | CC0-1.0 | Surface Photogrammetry",
+      "sourceUrl": "https://ambientcg.com/view?id=PaintedPlaster017",
+      "sourceAssetId": "PaintedPlaster017",
+      "authors": {
+        "ambientCG / Lennart Demes": "Publisher and site owner. The page does not separately name a camera operator."
+      },
+      "acquisitionMethod": "Surface Photogrammetry",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "physicalSizeM": null,
+      "archiveSha256": "37273fc6baf6c3ea81626fa1b0d3b5444cfed7e1dbd8dafe6aeaaed037c3d650",
+      "rawMaps": {
+        "Color": {
+          "filename": "PaintedPlaster017_2K-PNG_Color.png",
+          "bytes": 2675232,
+          "sha256": "d1c12804d3643714780f7bbd1cf76c7cb94b4d01169826efcefb1a7d4d389380",
+          "width": 2048,
+          "height": 1024
+        },
+        "Displacement": {
+          "filename": "PaintedPlaster017_2K-PNG_Displacement.png",
+          "bytes": 3781292,
+          "sha256": "f233287e74d86bfc1c6b1dcfee850d932ccb0652727c4ebbf0ac6a3960976a9a",
+          "width": 2048,
+          "height": 1024
+        },
+        "NormalGL": {
+          "filename": "PaintedPlaster017_2K-PNG_NormalGL.png",
+          "bytes": 11863789,
+          "sha256": "f67bea6cf27359a163067d2c2db34102d65ebe452372572da8ac329dbc708dbb",
+          "width": 2048,
+          "height": 1024
+        },
+        "Roughness": {
+          "filename": "PaintedPlaster017_2K-PNG_Roughness.png",
+          "bytes": 956578,
+          "sha256": "8710837b928d7e0fe562971f8166f6a397fe8b915db09ec6fd121d2dd042a2c5",
+          "width": 2048,
+          "height": 1024
+        }
+      },
+      "processing": "Stacked two half-shifted copies of native 2048x1024 seamless plaster to preserve exact 2:1 aspect in 512x512 square layer; subtle AO derived from native Displacement (no publisher AO).",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "derived from native Displacement (publisher AO absent)",
+        "roughness": "native Roughness"
+      }
+    },
+    "pavingStoneAlbedo": {
+      "path": "paving-stone-albedo.webp",
+      "bytes": 16674,
+      "sha256": "0481688634eec8a2d83b09f027f1485325bce62f12c25f806f0123a673f420aa",
+      "usage": "Stupa platform stone paving flagstones and entry steps (Surface.Sandstone) - sRGB real-photo albedo",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "srgb",
+      "linearMeanRgb": [
+        0.18473,
+        0.19327,
+        0.20933
+      ],
+      "source": "PavingStones029 (https://ambientcg.com/view?id=PavingStones029) | CC0-1.0 | Surface Photogrammetry",
+      "sourceUrl": "https://ambientcg.com/view?id=PavingStones029",
+      "sourceAssetId": "PavingStones029",
+      "authors": {
+        "ambientCG / Lennart Demes": "Publisher and site owner. The page does not separately name a camera operator."
+      },
+      "acquisitionMethod": "Surface Photogrammetry",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "physicalSizeM": null,
+      "archiveSha256": "0fec70f9d2304df68577dff5efb8f99af7e44bf9e34150aa1cca22ca6d2bb017",
+      "rawMaps": {
+        "AO": {
+          "filename": "PavingStones029_2K-JPG_AmbientOcclusion.jpg",
+          "bytes": 1196600,
+          "sha256": "39046c23f8fd93758bf799bb555789aab4644ddd13a883ef8452a7b7117ee130",
+          "width": 2048,
+          "height": 2048
+        },
+        "Color": {
+          "filename": "PavingStones029_2K-JPG_Color.jpg",
+          "bytes": 4008061,
+          "sha256": "86de38fc23391f12ddcf86e489901be1b3dd2f2eedd79674eb2fc87c403cbf12",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "PavingStones029_2K-JPG_Displacement.jpg",
+          "bytes": 979043,
+          "sha256": "ac081c22b114d6dabb2d1424b644484d40eb8a34f70391129d41e3b1df05a7b5",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "PavingStones029_2K-JPG_NormalGL.jpg",
+          "bytes": 7589496,
+          "sha256": "98faa6264fb787e864a490003d5c8daacc1da48dac5167245d196b5ad4354902",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "PavingStones029_2K-JPG_Roughness.jpg",
+          "bytes": 2125009,
+          "sha256": "fabdf2581bd1510c35d951cac5cea05190062fb07caf23ceef242ab183d65491",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "pavingStoneDetail": {
+      "path": "paving-stone-detail.webp",
+      "bytes": 205868,
+      "sha256": "687518ee9965e7e2a07fdcf65fda11ded97371a834f9173684662b2a866d3e0c",
+      "usage": "Stupa platform stone paving flagstones and entry steps (Surface.Sandstone) - linear RG normalXY (V-down), B AO, A Roughness",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "linear",
+      "source": "PavingStones029 (https://ambientcg.com/view?id=PavingStones029) | CC0-1.0 | Surface Photogrammetry",
+      "sourceUrl": "https://ambientcg.com/view?id=PavingStones029",
+      "sourceAssetId": "PavingStones029",
+      "authors": {
+        "ambientCG / Lennart Demes": "Publisher and site owner. The page does not separately name a camera operator."
+      },
+      "acquisitionMethod": "Surface Photogrammetry",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "physicalSizeM": null,
+      "archiveSha256": "0fec70f9d2304df68577dff5efb8f99af7e44bf9e34150aa1cca22ca6d2bb017",
+      "rawMaps": {
+        "AO": {
+          "filename": "PavingStones029_2K-JPG_AmbientOcclusion.jpg",
+          "bytes": 1196600,
+          "sha256": "39046c23f8fd93758bf799bb555789aab4644ddd13a883ef8452a7b7117ee130",
+          "width": 2048,
+          "height": 2048
+        },
+        "Color": {
+          "filename": "PavingStones029_2K-JPG_Color.jpg",
+          "bytes": 4008061,
+          "sha256": "86de38fc23391f12ddcf86e489901be1b3dd2f2eedd79674eb2fc87c403cbf12",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "PavingStones029_2K-JPG_Displacement.jpg",
+          "bytes": 979043,
+          "sha256": "ac081c22b114d6dabb2d1424b644484d40eb8a34f70391129d41e3b1df05a7b5",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "PavingStones029_2K-JPG_NormalGL.jpg",
+          "bytes": 7589496,
+          "sha256": "98faa6264fb787e864a490003d5c8daacc1da48dac5167245d196b5ad4354902",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "PavingStones029_2K-JPG_Roughness.jpg",
+          "bytes": 2125009,
+          "sha256": "fabdf2581bd1510c35d951cac5cea05190062fb07caf23ceef242ab183d65491",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "stoneMasonryAlbedo": {
+      "path": "stone-masonry-albedo.webp",
+      "bytes": 79530,
+      "sha256": "8e36627a4e32e7c2099a670e7c9f299ff63fd4ecd9c3251ccd25f39db7a99e19",
+      "usage": "Dressed highland stone foundations, retaining walls, plinths, and stone kerbs (stone Surface.Plinth, Surface.Kerb) - sRGB real-photo albedo",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "srgb",
+      "linearMeanRgb": [
+        0.20713,
+        0.19192,
+        0.16421
+      ],
+      "source": "japanese_stone_wall (https://polyhaven.com/a/japanese_stone_wall) | CC0-1.0 | Photography",
+      "sourceUrl": "https://polyhaven.com/a/japanese_stone_wall",
+      "sourceAssetId": "japanese_stone_wall",
+      "authors": {
+        "Rico Cilliers": "Tiling",
+        "Charlotte Baglioni": "Photography",
+        "Dario Barresi": "Processing"
+      },
+      "acquisitionMethod": "Photography",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        1.9,
+        1.9
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "japanese_stone_wall_diff_2k.jpg",
+          "bytes": 4623186,
+          "sha256": "a411d298f552c62f9cce4aab216f1cff06391955c5e0e187c6cfae446523a583",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "japanese_stone_wall_nor_gl_2k.jpg",
+          "bytes": 4093483,
+          "sha256": "9d3486706b09e1860864de236d082f5949dfb16979b5c789202a21b5a3b5e363",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "japanese_stone_wall_rough_2k.jpg",
+          "bytes": 2607278,
+          "sha256": "49f68275dc40174e115039d2fab9a317ccdcdca9033e77adfb7d6b113a133754",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "japanese_stone_wall_ao_2k.jpg",
+          "bytes": 2185746,
+          "sha256": "46965e9a86143041fad0af93793f61b4e7c70b9e0b07fd44e112a2674c717a47",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "japanese_stone_wall_disp_2k.jpg",
+          "bytes": 859281,
+          "sha256": "b8ec635446fb9d1a589aad8fb8c84eecb86b41e894099e6259c359aae55f2f33",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "stoneMasonryDetail": {
+      "path": "stone-masonry-detail.webp",
+      "bytes": 243882,
+      "sha256": "d0a3e6d229cd1bb9b47073783e6c3c520b493f295baf95f7e71967d195713cd2",
+      "usage": "Dressed highland stone foundations, retaining walls, plinths, and stone kerbs (stone Surface.Plinth, Surface.Kerb) - linear RG normalXY (V-down), B AO, A Roughness",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "linear",
+      "source": "japanese_stone_wall (https://polyhaven.com/a/japanese_stone_wall) | CC0-1.0 | Photography",
+      "sourceUrl": "https://polyhaven.com/a/japanese_stone_wall",
+      "sourceAssetId": "japanese_stone_wall",
+      "authors": {
+        "Rico Cilliers": "Tiling",
+        "Charlotte Baglioni": "Photography",
+        "Dario Barresi": "Processing"
+      },
+      "acquisitionMethod": "Photography",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        1.9,
+        1.9
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "japanese_stone_wall_diff_2k.jpg",
+          "bytes": 4623186,
+          "sha256": "a411d298f552c62f9cce4aab216f1cff06391955c5e0e187c6cfae446523a583",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "japanese_stone_wall_nor_gl_2k.jpg",
+          "bytes": 4093483,
+          "sha256": "9d3486706b09e1860864de236d082f5949dfb16979b5c789202a21b5a3b5e363",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "japanese_stone_wall_rough_2k.jpg",
+          "bytes": 2607278,
+          "sha256": "49f68275dc40174e115039d2fab9a317ccdcdca9033e77adfb7d6b113a133754",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "japanese_stone_wall_ao_2k.jpg",
+          "bytes": 2185746,
+          "sha256": "46965e9a86143041fad0af93793f61b4e7c70b9e0b07fd44e112a2674c717a47",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "japanese_stone_wall_disp_2k.jpg",
+          "bytes": 859281,
+          "sha256": "b8ec635446fb9d1a589aad8fb8c84eecb86b41e894099e6259c359aae55f2f33",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "clayRoofAlbedo": {
+      "path": "clay-roof-albedo.webp",
+      "bytes": 89554,
+      "sha256": "3bd698553685025e33cf1071bf2419bb449c7f4d88cd4b336bba7da4445bdbe6",
+      "usage": "Viewing pavilion clay roof tiles and building roofs/eaves (Surface.Roof) - sRGB real-photo albedo",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "srgb",
+      "linearMeanRgb": [
+        0.43822,
+        0.27965,
+        0.16106
+      ],
+      "source": "roof_tiles (https://polyhaven.com/a/roof_tiles) | CC0-1.0 | Donated texture accepted by Poly Haven. Submission rules require photo scanning or photometric stereo. The per-asset credit is All and does not distinguish the technique.",
+      "sourceUrl": "https://polyhaven.com/a/roof_tiles",
+      "sourceAssetId": "roof_tiles",
+      "authors": {
+        "Stephan Seeliger": "All"
+      },
+      "acquisitionMethod": "Donated texture accepted by Poly Haven. Submission rules require photo scanning or photometric stereo. The per-asset credit is All and does not distinguish the technique.",
+      "methodEvidence": "Library-level + confirmed donation, not asset-specific photography credit",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        2.0,
+        2.0
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "roof_tiles_diff_2k.jpg",
+          "bytes": 4415733,
+          "sha256": "3b09b333e68460beb2a127216f393da4806063e4d330617817f9deb762909f13",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "roof_tiles_nor_gl_2k.jpg",
+          "bytes": 3695438,
+          "sha256": "35e06336354d047ec422f499a68ecd9e0d0fe0acb24453fb76eccd3006c72bcf",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "roof_tiles_rough_2k.jpg",
+          "bytes": 3739177,
+          "sha256": "6c29fd6569769b00572d1439ed29a6c61074195cb145958bcc28c206efa7dacb",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "roof_tiles_ao_2k.jpg",
+          "bytes": 2171908,
+          "sha256": "806466e17b01e634b0bbcd9f66b95c825c74a114f8b16d18667c60b5a3c86100",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "roof_tiles_disp_2k.jpg",
+          "bytes": 1076889,
+          "sha256": "9914f134c54f75056f6a7d5f809f1c7c6c86134625070b807af4ddc5c6d4f0c5",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "clayRoofDetail": {
+      "path": "clay-roof-detail.webp",
+      "bytes": 246722,
+      "sha256": "6d2d03cb8784a989ba83f645e3457ca2ad259a8a4babaeff2ce8c8dd0e2410a5",
+      "usage": "Viewing pavilion clay roof tiles and building roofs/eaves (Surface.Roof) - linear RG normalXY (V-down), B AO, A Roughness",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "linear",
+      "source": "roof_tiles (https://polyhaven.com/a/roof_tiles) | CC0-1.0 | Donated texture accepted by Poly Haven. Submission rules require photo scanning or photometric stereo. The per-asset credit is All and does not distinguish the technique.",
+      "sourceUrl": "https://polyhaven.com/a/roof_tiles",
+      "sourceAssetId": "roof_tiles",
+      "authors": {
+        "Stephan Seeliger": "All"
+      },
+      "acquisitionMethod": "Donated texture accepted by Poly Haven. Submission rules require photo scanning or photometric stereo. The per-asset credit is All and does not distinguish the technique.",
+      "methodEvidence": "Library-level + confirmed donation, not asset-specific photography credit",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        2.0,
+        2.0
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "roof_tiles_diff_2k.jpg",
+          "bytes": 4415733,
+          "sha256": "3b09b333e68460beb2a127216f393da4806063e4d330617817f9deb762909f13",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "roof_tiles_nor_gl_2k.jpg",
+          "bytes": 3695438,
+          "sha256": "35e06336354d047ec422f499a68ecd9e0d0fe0acb24453fb76eccd3006c72bcf",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "roof_tiles_rough_2k.jpg",
+          "bytes": 3739177,
+          "sha256": "6c29fd6569769b00572d1439ed29a6c61074195cb145958bcc28c206efa7dacb",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "roof_tiles_ao_2k.jpg",
+          "bytes": 2171908,
+          "sha256": "806466e17b01e634b0bbcd9f66b95c825c74a114f8b16d18667c60b5a3c86100",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "roof_tiles_disp_2k.jpg",
+          "bytes": 1076889,
+          "sha256": "9914f134c54f75056f6a7d5f809f1c7c6c86134625070b807af4ddc5c6d4f0c5",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "giltMetalAlbedo": {
+      "path": "gilt-metal-albedo.webp",
+      "bytes": 2238,
+      "sha256": "f4815dd228976d8111b1dbed7f9f6195ce5cdf356fdf3f1977002fb32c36334a",
+      "usage": "White stupa golden spires, niches, prayer wheels, and gateway metalwork (Surface.Metal; real photo Color only, reflectance unmeasured) - sRGB real-photo albedo",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "srgb",
+      "linearMeanRgb": [
+        0.63905,
+        0.37233,
+        0.06432
+      ],
+      "source": "Gold_slightly_chipped_marked_seamless_metal_surface_texture (https://commons.wikimedia.org/wiki/File:Gold_slightly_chipped_marked_seamless_metal_surface_texture.jpg) | CC0-1.0 | Photographed metal surface, SONY DSC-RX100. Gold in appearance, composition and gilding process unknown. Seamless color only, not a scanned material set.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_slightly_chipped_marked_seamless_metal_surface_texture.jpg",
+      "sourceAssetId": "Gold_slightly_chipped_marked_seamless_metal_surface_texture",
+      "authors": {
+        "Sisters.seamless": "Photographer and seamless texture processing in GIMP"
+      },
+      "acquisitionMethod": "Photographed metal surface, SONY DSC-RX100. Gold in appearance, composition and gilding process unknown. Seamless color only, not a scanned material set.",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "physicalSizeM": null,
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "Gold_slightly_chipped_marked_seamless_metal_surface_texture.jpg",
+          "bytes": 292391,
+          "sha256": "b43a37d878730622154a5f996a79db65a02c2db37b67c9f59c564cde015e5e06",
+          "width": 1563,
+          "height": 1563
+        }
+      },
+      "processing": "Real-camera CC0 seamless Color downsampled to 512x512; publisher provides Color only, so NormalXY/AO/Roughness are flat unmeasured shader defaults (not scanned).",
+      "channels": {
+        "albedo": "native Color (real photo)",
+        "normalXY": "neutral flat 0.5 (not scanned)",
+        "ao": "neutral 1.0 (not scanned)",
+        "roughness": "constant 0.36 shader parameter (not scanned)"
+      }
+    },
+    "giltMetalDetail": {
+      "path": "gilt-metal-detail.webp",
+      "bytes": 602,
+      "sha256": "a7e7eda5ab9662361e5ab0da04221d3f8a5c60c1d470fcd236edfcd6266f252b",
+      "usage": "White stupa golden spires, niches, prayer wheels, and gateway metalwork (Surface.Metal; real photo Color only, reflectance unmeasured) - linear RG normalXY (V-down), B AO, A Roughness",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "linear",
+      "source": "Gold_slightly_chipped_marked_seamless_metal_surface_texture (https://commons.wikimedia.org/wiki/File:Gold_slightly_chipped_marked_seamless_metal_surface_texture.jpg) | CC0-1.0 | Photographed metal surface, SONY DSC-RX100. Gold in appearance, composition and gilding process unknown. Seamless color only, not a scanned material set.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_slightly_chipped_marked_seamless_metal_surface_texture.jpg",
+      "sourceAssetId": "Gold_slightly_chipped_marked_seamless_metal_surface_texture",
+      "authors": {
+        "Sisters.seamless": "Photographer and seamless texture processing in GIMP"
+      },
+      "acquisitionMethod": "Photographed metal surface, SONY DSC-RX100. Gold in appearance, composition and gilding process unknown. Seamless color only, not a scanned material set.",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "physicalSizeM": null,
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "Gold_slightly_chipped_marked_seamless_metal_surface_texture.jpg",
+          "bytes": 292391,
+          "sha256": "b43a37d878730622154a5f996a79db65a02c2db37b67c9f59c564cde015e5e06",
+          "width": 1563,
+          "height": 1563
+        }
+      },
+      "processing": "Real-camera CC0 seamless Color downsampled to 512x512; publisher provides Color only, so NormalXY/AO/Roughness are flat unmeasured shader defaults (not scanned).",
+      "channels": {
+        "albedo": "native Color (real photo)",
+        "normalXY": "neutral flat 0.5 (not scanned)",
+        "ao": "neutral 1.0 (not scanned)",
+        "roughness": "constant 0.36 shader parameter (not scanned)"
+      }
+    },
+    "forecourtGravelAlbedo": {
+      "path": "forecourt-gravel-albedo.webp",
+      "bytes": 120046,
+      "sha256": "0a5533d68985d456ff6c2d0f921726400d75faafd8f2d113079b791caa61fb62",
+      "usage": "Compacted highland gravel apron between viewing deck and highway (Surface.Earth) - sRGB real-photo albedo",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "srgb",
+      "linearMeanRgb": [
+        0.41866,
+        0.39726,
+        0.34225
+      ],
+      "source": "gravel_floor_02 (https://polyhaven.com/a/gravel_floor_02) | CC0-1.0 | Photography",
+      "sourceUrl": "https://polyhaven.com/a/gravel_floor_02",
+      "sourceAssetId": "gravel_floor_02",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Dimitrios Savva": "Photography"
+      },
+      "acquisitionMethod": "Photography",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        2.0,
+        2.0
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "gravel_floor_02_diff_2k.jpg",
+          "bytes": 4698557,
+          "sha256": "27c8953655dd2f289106106bb2c2c4845f77152bf1621b3d7091bd43b5083ffc",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "gravel_floor_02_nor_gl_2k.jpg",
+          "bytes": 5894173,
+          "sha256": "90f2f22016142f5ad725f8fc5540d8c9ad347db233b7540e2ab33f25ba9298e4",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "gravel_floor_02_rough_2k.jpg",
+          "bytes": 2698006,
+          "sha256": "76f84ef27c72cffb1b1906c6a5b06cb06db664d2d6cb6c0ba2ee996c04e2607d",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "gravel_floor_02_ao_2k.jpg",
+          "bytes": 4279088,
+          "sha256": "f40680eaf50c5c456b72d1b7466c2c32e26e04559c2b188e92c1adf87ce614d7",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "gravel_floor_02_disp_2k.jpg",
+          "bytes": 2160182,
+          "sha256": "0fdfd2961efadaba61e65c2a2557f17cdeb34c0b49b5ce82bef4824618be499f",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "forecourtGravelDetail": {
+      "path": "forecourt-gravel-detail.webp",
+      "bytes": 318892,
+      "sha256": "75ef016520ba710d05886937b3cbe0aecf8790759466676513f775c9c6ddfe05",
+      "usage": "Compacted highland gravel apron between viewing deck and highway (Surface.Earth) - linear RG normalXY (V-down), B AO, A Roughness",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "linear",
+      "source": "gravel_floor_02 (https://polyhaven.com/a/gravel_floor_02) | CC0-1.0 | Photography",
+      "sourceUrl": "https://polyhaven.com/a/gravel_floor_02",
+      "sourceAssetId": "gravel_floor_02",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Dimitrios Savva": "Photography"
+      },
+      "acquisitionMethod": "Photography",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        2.0,
+        2.0
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "gravel_floor_02_diff_2k.jpg",
+          "bytes": 4698557,
+          "sha256": "27c8953655dd2f289106106bb2c2c4845f77152bf1621b3d7091bd43b5083ffc",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "gravel_floor_02_nor_gl_2k.jpg",
+          "bytes": 5894173,
+          "sha256": "90f2f22016142f5ad725f8fc5540d8c9ad347db233b7540e2ab33f25ba9298e4",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "gravel_floor_02_rough_2k.jpg",
+          "bytes": 2698006,
+          "sha256": "76f84ef27c72cffb1b1906c6a5b06cb06db664d2d6cb6c0ba2ee996c04e2607d",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "gravel_floor_02_ao_2k.jpg",
+          "bytes": 4279088,
+          "sha256": "f40680eaf50c5c456b72d1b7466c2c32e26e04559c2b188e92c1adf87ce614d7",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "gravel_floor_02_disp_2k.jpg",
+          "bytes": 2160182,
+          "sha256": "0fdfd2961efadaba61e65c2a2557f17cdeb34c0b49b5ce82bef4824618be499f",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "forecourtAsphaltAlbedo": {
+      "path": "forecourt-asphalt-albedo.webp",
+      "bytes": 63568,
+      "sha256": "3640c39d555f4a74a15a11971662b47195221d421719e7f91bc916c750e9e104",
+      "usage": "Forecourt weathered mountain asphalt lane along stupas (site.ts Surface.Road only; excludes landmarks.ts roadMesh) - sRGB real-photo albedo",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "srgb",
+      "linearMeanRgb": [
+        0.23856,
+        0.22293,
+        0.21095
+      ],
+      "source": "asphalt_04 (https://polyhaven.com/a/asphalt_04) | CC0-1.0 | Photography",
+      "sourceUrl": "https://polyhaven.com/a/asphalt_04",
+      "sourceAssetId": "asphalt_04",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Sergej Majboroda": "Photography"
+      },
+      "acquisitionMethod": "Photography",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        4.04,
+        4.04
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "asphalt_04_diff_2k.jpg",
+          "bytes": 3999385,
+          "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "asphalt_04_nor_gl_2k.jpg",
+          "bytes": 4581129,
+          "sha256": "16ab393a8e9135ff1f30545bc0bc46b7b7f79da8db881bcb0da22cd12d528257",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "asphalt_04_rough_2k.jpg",
+          "bytes": 2281861,
+          "sha256": "4a5090564b400e481af564f97e2f8ba0db820a61f6b2d50d0cfe92160a7161ab",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "asphalt_04_ao_2k.jpg",
+          "bytes": 2143804,
+          "sha256": "ba98b9ec276e8eee68a5b01b411207f386471ac898bac641380f4f5a5ae7b6ce",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "asphalt_04_disp_2k.jpg",
+          "bytes": 1812846,
+          "sha256": "8cd3db77f2d618cb0c6ed46f043355541cc9e2b725fa335d10e0d2b0511f0aea",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    },
+    "forecourtAsphaltDetail": {
+      "path": "forecourt-asphalt-detail.webp",
+      "bytes": 157034,
+      "sha256": "0bf706385aab6bee8cff8fe2daa72dcc659ec668d0436d5e21a1f617992e7060",
+      "usage": "Forecourt weathered mountain asphalt lane along stupas (site.ts Surface.Road only; excludes landmarks.ts roadMesh) - linear RG normalXY (V-down), B AO, A Roughness",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "linear",
+      "source": "asphalt_04 (https://polyhaven.com/a/asphalt_04) | CC0-1.0 | Photography",
+      "sourceUrl": "https://polyhaven.com/a/asphalt_04",
+      "sourceAssetId": "asphalt_04",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Sergej Majboroda": "Photography"
+      },
+      "acquisitionMethod": "Photography",
+      "methodEvidence": "Asset-level publisher photography/photogrammetry metadata",
+      "onsite": false,
+      "siteOriginNote": "Off-site real-world physical surface capture (CC0 analogue, not photographed at Wunongding)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "physicalSizeM": [
+        4.04,
+        4.04
+      ],
+      "archiveSha256": null,
+      "rawMaps": {
+        "Color": {
+          "filename": "asphalt_04_diff_2k.jpg",
+          "bytes": 3999385,
+          "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976",
+          "width": 2048,
+          "height": 2048
+        },
+        "NormalGL": {
+          "filename": "asphalt_04_nor_gl_2k.jpg",
+          "bytes": 4581129,
+          "sha256": "16ab393a8e9135ff1f30545bc0bc46b7b7f79da8db881bcb0da22cd12d528257",
+          "width": 2048,
+          "height": 2048
+        },
+        "Roughness": {
+          "filename": "asphalt_04_rough_2k.jpg",
+          "bytes": 2281861,
+          "sha256": "4a5090564b400e481af564f97e2f8ba0db820a61f6b2d50d0cfe92160a7161ab",
+          "width": 2048,
+          "height": 2048
+        },
+        "AO": {
+          "filename": "asphalt_04_ao_2k.jpg",
+          "bytes": 2143804,
+          "sha256": "ba98b9ec276e8eee68a5b01b411207f386471ac898bac641380f4f5a5ae7b6ce",
+          "width": 2048,
+          "height": 2048
+        },
+        "Displacement": {
+          "filename": "asphalt_04_disp_2k.jpg",
+          "bytes": 1812846,
+          "sha256": "8cd3db77f2d618cb0c6ed46f043355541cc9e2b725fa335d10e0d2b0511f0aea",
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      "processing": "Direct 2048x2048 -> 512x512 Lanczos conversion of native scanned Color, NormalGL (V-down), AO, and Roughness.",
+      "channels": {
+        "albedo": "native Color",
+        "normalXY": "native NormalGL (V-down)",
+        "ao": "native AO",
+        "roughness": "native Roughness"
+      }
+    }
+  }
+}
